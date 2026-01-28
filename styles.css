@@ -1,0 +1,43 @@
+#playing-cards {
+  display: flex;
+  flex-wrap: wrap;                 
+  justify-content: center;       
+  gap: 20px;                    
+  padding: 20px;
+}
+
+
+.card {
+  display: flex;              
+  justify-content: space-between;
+  width: 160px;
+  height: 220px;
+  border: 2px solid black;
+  border-radius: 8px;
+  padding: 10px;
+  background: white;
+  font-size: 20px;
+}
+
+
+.left {
+  align-self: flex-start;   
+}
+
+
+.middle {
+  display: flex; 
+  flex-direction: column; 
+  align-self: center; 
+  text-align: center;
+  font-size: 24px;
+}
+
+
+.right {
+  align-self: flex-end; 
+}
+
+.heart, .dimond {
+ color: red;
+}
